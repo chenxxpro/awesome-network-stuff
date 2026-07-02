@@ -896,6 +896,7 @@
 - [**71**星][2y] [JS] [kureev/react-native-network-proxy](https://github.com/kureev/react-native-network-proxy) Network debugger (logger) for React Native apps
 - [**62**星][4m] [C] [sonertari/sslproxy](https://github.com/sonertari/sslproxy) Transparent SSL/TLS proxy for decrypting and diverting network traffic to other programs, such as UTM services, for deep SSL inspection
 - [**62**星][1m] [Lua] [yelp/casper](https://github.com/yelp/casper) Yelp's internal caching proxy, powered by Nginx and OpenResty at its core
+- [**1**星][new] [Rust] [MoonProxyHQ/moonproxy-desktop](https://github.com/MoonProxyHQ/moonproxy-desktop) 月神代理：跨平台 FRP 内网穿透桌面 GUI 客户端。基于 Tauri v2 + Vue 3 + Rust 构建，内置 frpc，可视化配置 TCP/UDP/HTTP/HTTPS 隧道，一键启停，支持 macOS 与 Windows，MIT 协议开源。官网 https://moonproxy.app
 - [**60**星][8m] [JS] [try-to/electron-proxy](https://github.com/try-to/electron-proxy) 基于electron开发的内网穿透工具，支持多系统，支持任意本地端口.
 - [**58**星][3y] [nidom/buff](https://github.com/nidom/buff) A proxy tool for macOS.
 - [**58**星][7m] [JS] [pownjs/pown-proxy](https://github.com/pownjs/pown-proxy) Pown Proxy is a versatile web application security testing proxy with cool TUI features.
